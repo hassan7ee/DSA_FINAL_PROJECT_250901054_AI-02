@@ -3,6 +3,7 @@
 
 #include <iostream>
 #include <iomanip>
+using namespace std;
 
 struct ConsumptionRecord {
     int recordID;
@@ -28,13 +29,13 @@ struct ConsumptionRecord {
     }
 
     void print() const {
-        std::cout << "ID: " << recordID
-                  << " | House: " << householdID
-                  << " | Appliance: " << applianceID
-                  << " | Date: " << date
-                  << " | Power: " << powerWatts << "W"
-                  << " | Hours: " << std::fixed << std::setprecision(2) << hoursUsed
-                  << " | Units: " << unitsConsumed << " kWh\n";
+        cout << "ID: " << recordID
+             << " | House: " << householdID
+             << " | Appliance: " << applianceID
+             << " | Date: " << date
+             << " | Power: " << powerWatts << "W"
+             << " | Hours: " << fixed << setprecision(2) << hoursUsed
+             << " | Units: " << unitsConsumed << " kWh\n";
     }
 };
 
